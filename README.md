@@ -18,7 +18,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/umershehzad63)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://umershehzad63portfolio.netlify.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umershehzad.at1863@gmail.com)
-[![CouchMail](https://img.shields.io/badge/CouchMail-4CAF50?style=for-the-badge&logo=google&logoColor=white)](https://couchmail.vercel.app)
 
 ---
 
